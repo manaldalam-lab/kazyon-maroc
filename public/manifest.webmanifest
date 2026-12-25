@@ -1,0 +1,10 @@
+{
+  "name": "Kazyon Maroc",
+  "short_name": "Kazyon",
+  "description": "متجرك اليومي للتوفير",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#0b3d2e",
+  "icons": []
+}
